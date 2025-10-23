@@ -1,2 +1,4 @@
-# rede-social-com-banck-end-python
-o primeiro projeto robusto usando python web, nesse projeto eu pretendo criar uma rede social para estudantes, um local com feed, biblioteca, perfil e chat de conversa.
+fazer a estrutura de navegação entre login, cadastro e redifinir senha. // check
+- reunir dados de login e cadastro e vincular com banco de dados utilizando o flask
+- sincronizar paginas com flask e criar rotas especificas
+-

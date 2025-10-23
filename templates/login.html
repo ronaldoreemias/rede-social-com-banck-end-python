@@ -1,0 +1,109 @@
+<!-- tela de login | login.html -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título da página -->
+    <title>AlunoConnect | Login</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../static/img/logo/logonaback.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../static/css/login.css">
+    <link rel="stylesheet" href="../static/css/dropdown-fix.css">
+
+</head>
+<body>
+
+    <header>
+        <div class="logo_marca">
+            <img src="../static/img/logo/logonaback.png" alt="Logo AlunoConnect" style="height: 50px;">
+            <h2><span><span class="aluno">Aluno</span><span class="connect">Connect</span></span> </h2>
+        </div>
+
+        <div class="acessar">
+
+            <form class="form-1" action="{{ url_for ('login') }}" method="POST">
+                
+                    <div >
+                        <label>Usuário</label>
+                    
+                        <input placeholder="Digite seu usuário"  type="text" name="usuario">
+                    </div>
+                
+                
+                    <div>
+                        <label>Senha</label>
+                    
+                        <input placeholder="Digite sua senha"  type="password" name="senha">
+                    </div>
+
+                    <div class="acessa_botao" >
+                        <button type="submit">Entrar</button>
+                
+                        <a href="/redefinirSenha" class="span">Esqueceu a senha?</a>
+                    </div>
+            </form>
+        </div>
+    </header>
+
+    <main>
+
+        <div class="main-container">
+            <!-- Lado esquerdo com logo e texto -->
+            <div class="left-side">
+                <img src="../static/img/logo/logonaback.png" alt="Logo AlunoConnect">
+                <h2><span><span class="aluno">Aluno</span><span class="connect">Connect</span></span> <span class="slogan">conecte-se, compartilhe e fortaleça sua comunidade acadêmica!</span></h2>
+            </div>
+    
+            <!-- Formulário de login -->
+            <div class="form" >
+                <h3>Criar uma nova conta</h3>
+                <p class="subtitle">Conecte mentes. Compartilhe conhecimento.</p>
+    
+                <div class="name-group">
+                    <div class="inputForm half">
+                        <input placeholder="Nome" class="input" type="text" name="firstname">
+                    </div>
+                    <div class="inputForm half">
+                        <input placeholder="Sobrenome" class="input" type="text" name="lastname">
+                    </div>
+                </div>
+    
+                
+                <a href="/cadastrass" style="text-decoration: none;">
+                    <button class="button-submit">Avançar</button>
+                </a>
+                
+            </div>
+        </div>
+    </main>
+    
+    <footer class="footer">
+        <div class="footer-content">
+            
+            <div class="footer-links">
+                <a href="#">Sobre</a>
+                <a href="#">Ajuda</a>
+                <a href="#">Privacidade</a>
+                <a href="#">Termos</a>
+                <a href="#">Carreiras</a>
+                <a href="#">Cookies</a>
+                <a href="/developers">Desenvolvedores</a>
+            </div>
+            <div class="footer-copyright">
+                <div class="logo-footer">
+                    <img src="../static/img/logo/logocomtext.png" alt="Logo AlunoConnect">
+                </div>
+                <div class="copyright">
+                © 2025
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

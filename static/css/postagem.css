@@ -1,0 +1,436 @@
+.forme_curtida{
+    display: flex;
+    align-items: center;
+    width: 30%;
+    gap: 25px;
+}
+
+
+.chat-flutuante {
+    position: fixed;
+    bottom: 20px;
+    right: 0;
+    margin-right: 350px;
+    width: 300px;
+    background: rgb(209, 209, 209);
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+    overflow: hidden;
+}
+
+.chat-header {
+    background: #03209e;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chat-header h5 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.chat-header button {
+    width: 20%;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.chat-content {
+    padding: 10px;
+}
+
+.chat-box-sim {
+    height: 300px;
+    overflow-y: auto;
+    background: #f8f9fa;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.input-area-sim {
+    display: flex;
+    gap: 10px;
+}
+
+.input-area-sim input {
+    flex: 1;
+    width: 70%;
+    padding: 8px;
+    border: 1px solid #dee2e6;
+    border-radius: 20px;
+    outline: none;
+}
+
+.input-area-sim button {
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.input-area-sim button:hover {
+    background: #0056b3;
+}
+
+
+
+
+.comentarios {
+    width: 100%;
+    margin: 20px auto;
+    padding: 3px 10px;
+    background-color: #f9f9f9; /* Cor de fundo neutra */
+    
+    border-radius: 8px; /* Canto arredondado */
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1); /* Leve sombra */
+}
+
+.comentarios ul {
+    list-style-type: none; /* Remove os marcadores padrão da lista */
+    padding: 0;
+    margin: 0;
+}
+
+.comentarios li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee; /* Linha divisória entre comentários */
+}
+
+.comentarios li:last-child {
+    border-bottom: none; /* Remove a borda do último comentário */
+    margin-bottom: 0;
+}
+
+.comentarios img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /* Faz a imagem ser redonda */
+    margin-right: 10px;
+    border: 1px solid #ccc; /* Borda ao redor da imagem */
+}
+
+.comentarios strong {
+    font-size: 14px;
+    color: #333; /* Título com cor neutra */
+    margin-right: 5px;
+}
+
+.comentarios p {
+    font-size: 13px;
+    color: #555; /* Cor cinza para o texto */
+    line-height: 1.4; /* Espaçamento entre as linhas */
+    margin: 0;
+}
+
+
+.foto_poste{
+    width: 100%;
+    height: 200px;
+}
+
+.area_foto_postagem{
+    height: 90%;
+}
+
+.conteudo_da_postagem{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+  
+}
+
+.texto_postagem {
+    display: flex;
+    justify-content: start;
+    width: 100%;
+    height: 10%;
+}
+
+.texto_postagem p{
+    color: rgb(3, 3, 3);
+}
+
+.numero_curtidas{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.numero_comentarios{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.forme_curtida p{
+    padding: 10px;
+    margin-top: 15px;
+}
+
+form button{
+    background: none;
+    border: none;
+}
+
+.header_postagem{
+    display: flex;
+    gap: 10px;
+}
+
+.comentar{
+    height: 30px;
+    display: flex;
+    align-items: center;
+}
+
+.barra_curtidas{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Estilização geral das postagens */
+.postagem {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 600px; /* Mantém a largura controlada */
+    margin: auto;
+    overflow-y: scroll;
+    max-height: 900px;
+}
+
+
+
+.postagem::-webkit-scrollbar {
+    background-color: rgba(255, 255, 255, 0);/* Oculta a barra de rolagem */
+}
+
+
+/* Cada postagem */
+.post {
+    background-color: #f8f4f4;
+    border-radius: 12px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.281);
+    padding: 15px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    
+}
+
+/* Nome do usuário */
+.nome {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Data e hora */
+.data-hora {
+    font-size: 12px;
+    color: #777;
+}
+
+/* Conteúdo da postagem */
+.texto {
+    font-size: 14px;
+    color: #222;
+}
+
+/* Barra de curtidas */
+.barra_curtidas {
+    width: 100%;
+    display: flex;
+    justify-content: start;
+}
+
+.barra_curtidas input[type="submit"] {
+    background: none;
+    border: none;
+    color: #ff2e63;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.barra_curtidas input[type="submit"]:hover {
+    text-decoration: underline;
+}
+
+/* Área de comentários */
+.area_comentarios {
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.heart-btn {
+    font-size: 20px;
+    color: gray;
+    transition: color 0.3s ease;
+}
+
+.heart-btn.curtido {
+    color: red;
+}
+
+.comentar {
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.comentar .barra_comentario {
+    width: 70%;
+    padding: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+.butao_comenta{
+    background-color: rgb(25, 25, 31);
+    color: white;
+    width: 30%;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.forme_modal{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.forme_modal textarea{
+    border: none;
+    border-radius: 7px;
+}
+
+.forme_modal input{
+    width: 20%;
+    background-color: rgb(0, 70, 128);
+    color: white;
+    padding: 7px;
+    border-radius: 10px;
+}
+
+.forme_foto{
+    display: flex;
+    flex-direction: column;
+    gap: 300px;
+}
+
+/* Estilo padrão para o botão */
+.heart-btn {
+    font-size: 24px;
+    color: #aaa;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease; /* Adiciona transições para suavizar o efeito */
+}
+
+/* Estilo quando o botão está curtido */
+.heart-btn.curtido {
+    color: #f00; /* Fica vermelho */
+    transform: scale(1.2); /* Aumenta ligeiramente o tamanho */
+}
+
+
+.forme_foto input[type="file"]{
+    text-decoration: none;
+}
+
+.forme_foto input[type="submit"]{
+    width: 20%;
+    margin-right: 50px;
+    padding: 10px;
+    background-color: rgb(6, 6, 158);
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+
+.forme_foto input[type="submit"]:hover{
+    background-color: blue;
+}
+
+/* Responsividade */
+@media screen and (max-width: 700px) {
+
+  .navbar{
+    position: absolute;
+    position: fixed;
+  }
+        .postagem {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 100%; /* Ajusta a largura para ocupar toda a tela */
+            margin: auto; /* Centraliza o conteúdo */
+            overflow: visible; /* Remove qualquer barra de rolagem */
+        }
+    
+
+    .barra_comentario{
+        padding: 5px;
+    }
+    
+    .butao_comenta{
+        padding: 9px;
+        border-radius: 10px;
+        font-size: 10px;
+    }
+
+    .barra_curtidas{
+        gap: 15px;
+        justify-content: space-between;
+    }
+
+    .postagem {
+        max-height: 500px;
+    }
+
+    .comentar{
+        gap: 10px;
+    }
+
+    .post {
+        background-color: #ffffff;
+        border-radius: 12px;
+        box-shadow: 10px 10px 10px rgba(255, 255, 255, 0);
+        padding: 15px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        justify-content: center;
+        
+    }
+
+    
+
+}

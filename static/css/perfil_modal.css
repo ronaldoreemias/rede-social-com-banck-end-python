@@ -1,0 +1,31 @@
+.analytics-card{
+    display: block;
+}
+
+.main-container {
+    max-width: 1128px;
+    margin: 24px auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: minmax(0, 770px) 300px;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+@media screen and (max-width: 700px) {
+    .main-container {
+        max-width: 1128px;
+        margin: 24px auto;
+        padding: 0 24px;
+        display: flex;
+        flex-direction: column;
+    }
+    .analytics-card{
+        display: none;
+    }
+    
+
+    .conteudo_perfil{
+        width: 100%;
+    }
+}
